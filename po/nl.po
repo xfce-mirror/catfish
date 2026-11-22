@@ -163,7 +163,7 @@ msgstr "_Openen met..."
 #. Location, Save _As, _Delete
 #: data/ui/CatfishWindow.ui:205
 msgid "Show in _File Manager"
-msgstr "Toon in bestandbeheerder"
+msgstr "Toon in _bestandbeheerder"
 
 #: data/ui/CatfishWindow.ui:216
 msgid "_Rename"
@@ -345,11 +345,11 @@ msgstr "Bestand_inhoud doorzoeken"
 
 #: data/ui/CatfishWindow.ui:1705
 msgid "_Match results exactly"
-msgstr "Exacte overeenkomst"
+msgstr "Exacte _overeenkomst"
 
 #: data/ui/CatfishWindow.ui:1758
 msgid "_Refresh search index..."
-msgstr "Zoekindex verversen..."
+msgstr "_Zoekindex verversen..."
 
 #: data/ui/CatfishWindow.ui:1813
 msgid "_Keyboard Shortcuts"
@@ -442,7 +442,7 @@ msgstr "Op zoekvak scherpstellen"
 
 #: catfish/CatfishShortcutsDialog.py:47
 msgid "Stop Ongoing Search"
-msgstr "Actieve zoekopdracht stilzetten"
+msgstr "Actieve zoekopdracht staken"
 
 #: catfish/CatfishShortcutsDialog.py:48
 msgid "Toggle Filter Sidebar"
@@ -585,7 +585,7 @@ msgstr "Meerdere vensters openen?"
 
 #: catfish/CatfishWindow.py:1450
 msgid "Continue opening {} file manager windows at once?"
-msgstr "Doorgaan met het tegelijk openen van {} bestandbeheersvensters?"
+msgstr "Doorgaan met het tegelijk openen van {} bestandbeheervensters?"
 
 #: catfish/CatfishWindow.py:1516
 msgid "Enter the new name:"
@@ -634,7 +634,7 @@ msgstr "Als u een bestand verwijdert, gaat het voorgoed verloren."
 
 #: catfish/CatfishWindow.py:1745
 msgid "Filename"
-msgstr "Bestandnaam"
+msgstr "Bestandsnaam"
 
 #: catfish/CatfishWindow.py:1746
 msgid "Size"
