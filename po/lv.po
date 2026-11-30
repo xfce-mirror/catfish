@@ -26,21 +26,21 @@ msgstr ""
 #: org.xfce.Catfish.desktop.in:3 data/ui/CatfishWindow.ui:1112
 #: catfish_lib/catfishconfig.py:89
 msgid "Catfish File Search"
-msgstr "Catfish failu meklēšana"
+msgstr "Catfish datņu meklēšana"
 
 #: org.xfce.Catfish.desktop.in:4
 msgid "File search"
-msgstr "Failu meklēšana"
+msgstr "Datņu meklēšana"
 
 #: org.xfce.Catfish.desktop.in:5
 msgid "Search the file system"
-msgstr "Meklēt failu sistēmā"
+msgstr "Meklēt datņu sistēmā"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or
 #. localize the semicolons! The list MUST also end with a semicolon!
 #: org.xfce.Catfish.desktop.in:7
 msgid "files;find;locate;lookup;search;"
-msgstr "faili;atrast;meklēt;meklēšana;files;find;locate;lookup;search;"
+msgstr "datnes;atrast;meklēt;meklēšana;files;find;locate;lookup;search;"
 
 #: data/ui/CatfishPreferences.ui:14
 msgid "Catfish Preferences"
@@ -68,7 +68,7 @@ msgstr "Logu izkārtojums"
 
 #: data/ui/CatfishPreferences.ui:269
 msgid "Show _hidden files in the results"
-msgstr "Rādīt rezultātos _slēptos failus"
+msgstr "Rādīt rezultātos _slēptās datnes"
 
 #: data/ui/CatfishPreferences.ui:285
 msgid "Show filter _sidebar"
@@ -76,11 +76,11 @@ msgstr "Rādīt filtru _sānjoslu"
 
 #: data/ui/CatfishPreferences.ui:301
 msgid "Show file sizes in binary format"
-msgstr "Rādīt failu izmērus binārā formātā"
+msgstr "Rādīt datņu izmērus binārā formātā"
 
 #: data/ui/CatfishPreferences.ui:305
 msgid "Uncheck to show file size in decimal format"
-msgstr "Noņemiet atzīmi, lai failu izmērus rādītu decimālā formātā"
+msgstr "Noņemiet atzīmi, lai datņu izmērus rādītu decimālā formātā"
 
 #: data/ui/CatfishPreferences.ui:324
 msgid "Display Options"
@@ -116,11 +116,11 @@ msgstr "Izslēgtās mapes"
 
 #: data/ui/CatfishPreferences.ui:485
 msgid "Close the search _window after opening a file"
-msgstr "Pēc faila atvēršanas aizvērt meklēšanas _logu"
+msgstr "Pēc datnes atvēršanas aizvērt meklēšanas _logu"
 
 #: data/ui/CatfishPreferences.ui:501
 msgid "Search within compressed files (.zip, .odt, .docx)"
-msgstr "Meklēt saspiestos failos (.zip, .odt, .docx)"
+msgstr "Meklēt saspiestās datnēs (.zip, .odt, .docx)"
 
 #: data/ui/CatfishPreferences.ui:523
 msgid "Miscellaneous"
@@ -161,7 +161,7 @@ msgstr "_Atvērt ar..."
 #. Location, Save _As, _Delete
 #: data/ui/CatfishWindow.ui:205
 msgid "Show in _File Manager"
-msgstr "Rādīt _failu pārvaldniekā"
+msgstr "Rādīt _datņu pārvaldniekā"
 
 #: data/ui/CatfishWindow.ui:216
 msgid "_Rename"
@@ -187,12 +187,12 @@ msgstr "_Dzēst..."
 
 #: data/ui/CatfishWindow.ui:295
 msgid "File Extensions"
-msgstr "Failu paplašinājumi"
+msgstr "Datņu paplašinājumi"
 
 #: data/ui/CatfishWindow.ui:316
 msgid "Enter a comma-separated list of file extensions (e.g. odt, png, txt)"
 msgstr ""
-"Ievadiet ar komatiem atdalītu failu paplašinājumu sarakstu (piemēram, odt, "
+"Ievadiet ar komatiem atdalītu datņu paplašinājumu sarakstu (piemēram, odt, "
 "png, txt)"
 
 #: data/ui/CatfishWindow.ui:344
@@ -278,7 +278,7 @@ msgstr "Meklēšanas datubāze ir vecāka par 7 dienām.  Vai atjaunināt tagad?
 
 #: data/ui/CatfishWindow.ui:803
 msgid "File Type"
-msgstr "Faila tips"
+msgstr "Datnes tips"
 
 #: data/ui/CatfishWindow.ui:942 catfish/CatfishWindow.py:1748
 msgid "Modified"
@@ -318,7 +318,7 @@ msgstr "Atjaunināt meklēšanas datubāzi"
 
 #: data/ui/CatfishWindow.ui:1518
 msgid "Search for files"
-msgstr "Meklēt failus"
+msgstr "Meklēt datnes"
 
 #: data/ui/CatfishWindow.ui:1564
 msgid "Compact List"
@@ -334,11 +334,11 @@ msgstr "Rādīt _sānjoslu"
 
 #: data/ui/CatfishWindow.ui:1673
 msgid "Show _hidden files"
-msgstr "Rādīt _slēptos failus"
+msgstr "Rādīt _slēptās datnes"
 
 #: data/ui/CatfishWindow.ui:1688
 msgid "Search file _contents"
-msgstr "Meklēt failu _saturā"
+msgstr "Meklēt datni _saturā"
 
 #: data/ui/CatfishWindow.ui:1705
 msgid "_Match results exactly"
@@ -350,7 +350,7 @@ msgstr "_Atsvaidzināt meklēšanas indeksu..."
 
 #: data/ui/CatfishWindow.ui:1813
 msgid "_Keyboard Shortcuts"
-msgstr "_Īsinājumtaustiņi"
+msgstr "_Saīsnes"
 
 #: data/ui/CatfishWindow.ui:1854
 msgid "_Preferences"
@@ -391,7 +391,7 @@ msgstr "Meklēt precīzas atbilsmes"
 
 #: catfish/__init__.py:56
 msgid "Include hidden files"
-msgstr "Iekļaut slēptos failus"
+msgstr "Iekļaut slēptās datnes"
 
 #: catfish/__init__.py:58
 msgid "Perform fulltext search"
@@ -412,15 +412,15 @@ msgstr ""
 
 #: catfish/__init__.py:65
 msgid "Close after selecting a file"
-msgstr "Aizvērt pēc faila izvēles"
+msgstr "Aizvērt pēc datnes izvēles"
 
 #: catfish/__init__.py:67
 msgid "Do not close after selecting a file"
-msgstr "Neaizvērt pēc faila izvēles"
+msgstr "Neaizvērt pēc datnes izvēles"
 
 #: catfish/CatfishShortcutsDialog.py:39
 msgid "Catfish Keyboard Shortcuts"
-msgstr "Catfish īsinājumtaustiņi"
+msgstr "Catfish saīsnes"
 
 #: catfish/CatfishShortcutsDialog.py:44
 msgid "Main Window"
@@ -444,7 +444,7 @@ msgstr "Pārslēgt filtru sānjoslu"
 
 #: catfish/CatfishShortcutsDialog.py:49
 msgid "Toggle Hidden Files"
-msgstr "Pārslēgt slēptos failus"
+msgstr "Pārslēgt slēptās datnes"
 
 #: catfish/CatfishShortcutsDialog.py:50
 msgid "Toggle Fullscreen Mode"
@@ -472,7 +472,7 @@ msgstr "Atvērt konteksta izvēlni"
 
 #: catfish/CatfishShortcutsDialog.py:57
 msgid "Show in File Manager"
-msgstr "Rādīt failu pārvaldniekā"
+msgstr "Rādīt datņu pārvaldniekā"
 
 #: catfish/CatfishShortcutsDialog.py:58
 msgid "Rename Selected Item"
@@ -511,7 +511,7 @@ msgid ""
 "Enter your query above to find your files\n"
 "or click the %s icon for more options."
 msgstr ""
-"Lai atrastu failus, augšā ievadiet vaicājumu\n"
+"Lai atrastu datnes, augšā ievadiet vaicājumu\n"
 "vai noklikšķiniet uz ikonas %s, lai redzētu vairāk opciju."
 
 #: catfish/CatfishWindow.py:829
@@ -575,7 +575,7 @@ msgstr "Atvērt vairākus logus?"
 
 #: catfish/CatfishWindow.py:1450
 msgid "Continue opening {} file manager windows at once?"
-msgstr "Vai turpināt, vienlaikus atverot {} failu pārvaldnieka logus?"
+msgstr "Vai turpināt, vienlaikus atverot {} datņu pārvaldnieka logus?"
 
 #: catfish/CatfishWindow.py:1516
 msgid "Enter the new name:"
@@ -616,15 +616,15 @@ msgid ""
 "permanently delete the %i selected files?"
 msgstr ""
 "Vai tiešām vēlaties \n"
-"neatgriezeniski dzēst atlasītos failus (%i)?"
+"neatgriezeniski dzēst atlasītās datnes (%i)?"
 
 #: catfish/CatfishWindow.py:1711
 msgid "If you delete a file, it is permanently lost."
-msgstr "Ja failu izdzēsīsiet, tas tiks neatgriezeniski zaudēts."
+msgstr "Ja datņu izdzēsīsiet, tas tiks neatgriezeniski zaudēts."
 
 #: catfish/CatfishWindow.py:1745
 msgid "Filename"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #: catfish/CatfishWindow.py:1746
 msgid "Size"
@@ -656,7 +656,7 @@ msgstr "Vakar"
 
 #: catfish/CatfishWindow.py:2189
 msgid "No files found."
-msgstr "Neviens fails nav atrasts."
+msgstr "Neviena datne nav atrasta."
 
 #: catfish/CatfishWindow.py:2191
 msgid ""
@@ -669,9 +669,9 @@ msgstr ""
 #: catfish/CatfishWindow.py:2200
 msgid "file"
 msgid_plural "files"
-msgstr[0] "fails"
-msgstr[1] "faili"
-msgstr[2] "failu"
+msgstr[0] "datne"
+msgstr[1] "datnes"
+msgstr[2] "datni"
 
 #: catfish/CatfishWindow.py:2201
 msgid "second"
@@ -706,7 +706,7 @@ msgstr "„%s” — rezultāti | Catfish"
 
 #: catfish_lib/catfishconfig.py:92
 msgid "Catfish is a versatile file searching tool."
-msgstr "Catfish ir daudzpusīgs failu meklēšanas rīks."
+msgstr "Catfish ir daudzpusīgs datņu meklēšanas rīks."
 
 #: catfish_lib/SudoDialog.py:124
 msgid "Password Required"
@@ -743,7 +743,7 @@ msgstr ""
 
 #: data/metainfo/catfish.appdata.xml.in:8
 msgid "Versatile file searching tool"
-msgstr "Daudzpusīgs failu meklēšanas rīks"
+msgstr "Daudzpusīgs datņu meklēšanas rīks"
 
 #: data/metainfo/catfish.appdata.xml.in:11
 msgid ""
@@ -753,11 +753,11 @@ msgid ""
 "modification date, file type, and file contents, users will no longer be "
 "dependent on the file manager or organization skills."
 msgstr ""
-"Catfish ir mazs, ātrs un jaudīgs failu meklēšanas rīks. Tam ir minimāla, uz "
-"rezultātiem vērsta saskarne, un tas palīdz atrast vajadzīgos failus bez "
-"failu pārvaldnieka. Ar jaudīgiem filtriem, piemēram, pēc izmaiņu datuma, "
-"faila tipa un faila satura, vairs nav jāpaļaujas uz failu pārvaldnieku vai "
-"prasmi kārtot failus."
+"Catfish ir mazs, ātrs un jaudīgs datņu meklēšanas rīks. Tam ir minimāla, uz "
+"rezultātiem vērsta saskarne, un tas palīdz atrast vajadzīgās datnes bez "
+"datņu pārvaldnieka. Ar jaudīgiem filtriem, piemēram, pēc izmaiņu datuma, "
+"datnes tipa un datnes satura, vairs nav jāpaļaujas uz datņu pārvaldnieku vai"
+" prasmi kārtot datnes."
 
 #: data/metainfo/catfish.appdata.xml.in:25
 msgid "The main Catfish window displaying image search results"
