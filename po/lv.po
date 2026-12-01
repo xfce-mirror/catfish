@@ -338,7 +338,7 @@ msgstr "Rādīt _slēptās datnes"
 
 #: data/ui/CatfishWindow.ui:1688
 msgid "Search file _contents"
-msgstr "Meklēt datni _saturā"
+msgstr "Meklēt datņu _saturā"
 
 #: data/ui/CatfishWindow.ui:1705
 msgid "_Match results exactly"
@@ -620,7 +620,7 @@ msgstr ""
 
 #: catfish/CatfishWindow.py:1711
 msgid "If you delete a file, it is permanently lost."
-msgstr "Ja datņu izdzēsīsiet, tas tiks neatgriezeniski zaudēts."
+msgstr "Ja datni izdzēsīsiet, tā tiks neatgriezeniski zaudēta."
 
 #: catfish/CatfishWindow.py:1745
 msgid "Filename"
@@ -671,7 +671,7 @@ msgid "file"
 msgid_plural "files"
 msgstr[0] "datne"
 msgstr[1] "datnes"
-msgstr[2] "datni"
+msgstr[2] "datņu"
 
 #: catfish/CatfishWindow.py:2201
 msgid "second"
