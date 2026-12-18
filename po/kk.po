@@ -26,7 +26,7 @@ msgstr ""
 #: org.xfce.Catfish.desktop.in:3 data/ui/CatfishWindow.ui:1112
 #: catfish_lib/catfishconfig.py:89
 msgid "Catfish File Search"
-msgstr "Catfish файлдарды іздеу"
+msgstr "Catfish файл іздеушісі"
 
 #: org.xfce.Catfish.desktop.in:4
 msgid "File search"
@@ -60,8 +60,7 @@ msgstr "За_манауи (CSD)"
 
 #: data/ui/CatfishPreferences.ui:213
 msgid "Your new window layout will be applied after restarting Catfish."
-msgstr ""
-"Жаңа терезе жаймасы Catfish қайта іске қосылғаннан кейін іске асырылады."
+msgstr "Жаңа терезе жаймасы Catfish қайта іске қосылғаннан кейін қолданылады."
 
 #: data/ui/CatfishPreferences.ui:236
 msgid "Window Layout"
@@ -73,7 +72,7 @@ msgstr "Нәтижелерде жас_ырын файлдарды көрсету
 
 #: data/ui/CatfishPreferences.ui:285
 msgid "Show filter _sidebar"
-msgstr "Сүзгі _бүйір панелін көрсету"
+msgstr "Сүзгілердің _бүйірлік панелін көрсету"
 
 #: data/ui/CatfishPreferences.ui:301
 msgid "Show file sizes in binary format"
@@ -81,7 +80,7 @@ msgstr "Файл өлшемдерін екілік пішімде көрсету
 
 #: data/ui/CatfishPreferences.ui:305
 msgid "Uncheck to show file size in decimal format"
-msgstr "Файл өлшемін ондық пішімде көрсету үшін белгішені алып тастаңыз"
+msgstr "Файл өлшемдерін ондық пішімде көрсету үшін құсбелгіні алып тастаңыз"
 
 #: data/ui/CatfishPreferences.ui:324
 msgid "Display Options"
@@ -89,7 +88,7 @@ msgstr "Көрсету баптаулары"
 
 #: data/ui/CatfishPreferences.ui:340
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: data/ui/CatfishPreferences.ui:382
 msgid "Path"
@@ -105,15 +104,15 @@ msgstr "Қ_осу"
 
 #: data/ui/CatfishPreferences.ui:424
 msgid "Remove Directory"
-msgstr "Буманы өшіру"
+msgstr "Буманы тізімнен алып тастау"
 
 #: data/ui/CatfishPreferences.ui:425
 msgid "_Remove"
-msgstr "Ө_шіру"
+msgstr "Алып та_стау"
 
 #: data/ui/CatfishPreferences.ui:453
 msgid "Exclude Directories"
-msgstr "Елемейтін бумалар"
+msgstr "Еленбейтін бумалар"
 
 #: data/ui/CatfishPreferences.ui:485
 msgid "Close the search _window after opening a file"
@@ -125,7 +124,7 @@ msgstr "Сығылған файлдар ішінен іздеу (.zip, .odt, .do
 
 #: data/ui/CatfishPreferences.ui:523
 msgid "Miscellaneous"
-msgstr "Әр түрлі"
+msgstr "Әртүрлі"
 
 #: data/ui/CatfishPreferences.ui:539
 msgid "Advanced"
@@ -162,7 +161,7 @@ msgstr "Кө_мегімен ашу..."
 #. Location, Save _As, _Delete
 #: data/ui/CatfishWindow.ui:205
 msgid "Show in _File Manager"
-msgstr "_Файлдар басқарушысында көрсету"
+msgstr "_Файл басқарушысында көрсету"
 
 #: data/ui/CatfishWindow.ui:216
 msgid "_Rename"
@@ -176,11 +175,11 @@ msgstr "Орналасуын _көшіріп алу"
 
 #: data/ui/CatfishWindow.ui:243
 msgid "_Save as..."
-msgstr "Қалайша _сақтау..."
+msgstr "Басқаша _сақтау..."
 
 #: data/ui/CatfishWindow.ui:254
 msgid "_Copy selected items to folder..."
-msgstr "Таңдалған нәрселерді бумаға _көшіру..."
+msgstr "Таңдалған элементтерді бумаға _көшіру..."
 
 #: data/ui/CatfishWindow.ui:271
 msgid "_Delete..."
@@ -192,9 +191,7 @@ msgstr "Файл кеңейтулері"
 
 #: data/ui/CatfishWindow.ui:316
 msgid "Enter a comma-separated list of file extensions (e.g. odt, png, txt)"
-msgstr ""
-"Үтірлермен ажыратылған файл кеңейтулер тізімін енгізіңіз (мыс. odt, png, "
-"txt)"
+msgstr "Файл кеңейтулерін үтірмен бөліп енгізіңіз (мысалы, odt, png, txt)"
 
 #: data/ui/CatfishWindow.ui:344
 msgid "Documents"
@@ -226,7 +223,7 @@ msgstr "Архивтер"
 
 #: data/ui/CatfishWindow.ui:400
 msgid "Other"
-msgstr "Басқа"
+msgstr "Басқалар"
 
 #: data/ui/CatfishWindow.ui:408
 msgid "Extension..."
@@ -246,11 +243,11 @@ msgstr "Бұл аптада"
 
 #: data/ui/CatfishWindow.ui:458
 msgid "This month"
-msgstr "Бұл ай"
+msgstr "Осы айда"
 
 #: data/ui/CatfishWindow.ui:466
 msgid "Custom..."
-msgstr "Таңдауыңызша..."
+msgstr "Пайдаланушылық..."
 
 #: data/ui/CatfishWindow.ui:538 data/ui/CatfishWindow.ui:633
 msgid "Go to Today"
@@ -275,7 +272,8 @@ msgstr "Жаңарту"
 
 #: data/ui/CatfishWindow.ui:745
 msgid "The search database is more than 7 days old.  Update now?"
-msgstr "Іздеу дерекқоры 7 күннен үлкен. Қазір жаңартыңыз ба?"
+msgstr ""
+"Іздеу дерекқорының жаңартылғанына 7 күннен асты. Оны қазір жаңарту керек пе?"
 
 #: data/ui/CatfishWindow.ui:803
 msgid "File Type"
@@ -291,7 +289,7 @@ msgstr "Нәтижелер табылған бойда көрсетіледі."
 
 #: data/ui/CatfishWindow.ui:1270
 msgid "Unlock"
-msgstr "Босату"
+msgstr "Құлпын ашу"
 
 #: data/ui/CatfishWindow.ui:1322
 msgid "<b>Database:</b>"
@@ -310,8 +308,8 @@ msgid ""
 "For faster search results, the search database needs to be refreshed.\n"
 "This action requires administrative rights."
 msgstr ""
-"Жылдам іздеу нәтижелері үшін іздеу дерекқорын жаңарту қажет.\n"
-"Бұл әрекет әкімшілік құқықтарды қажет етеді."
+"Іздеу нәтижелерін жылдам алу үшін іздеу дерекқорын жаңарту керек.\n"
+"Бұл әрекетке әкімші құқықтары қажет."
 
 #: data/ui/CatfishWindow.ui:1494
 msgid "Update Search Database"
@@ -327,11 +325,11 @@ msgstr "Ықшам тізім"
 
 #: data/ui/CatfishWindow.ui:1583
 msgid "Thumbnails"
-msgstr "Үлгілер"
+msgstr "Нобайлар"
 
 #: data/ui/CatfishWindow.ui:1634
 msgid "Show _sidebar"
-msgstr "_Бүйір панельді көрсету"
+msgstr "_Бүйірлік панельді көрсету"
 
 #: data/ui/CatfishWindow.ui:1673
 msgid "Show _hidden files"
@@ -339,11 +337,11 @@ msgstr "Жас_ырын файлдарды көрсету"
 
 #: data/ui/CatfishWindow.ui:1688
 msgid "Search file _contents"
-msgstr "Файл құрама_сынан іздеу"
+msgstr "Файл мазмұ_нынан іздеу"
 
 #: data/ui/CatfishWindow.ui:1705
 msgid "_Match results exactly"
-msgstr "Нәтижелерді _дәл сәйкестеу"
+msgstr "Тек _дәл сәйкестіктерді көрсету"
 
 #: data/ui/CatfishWindow.ui:1758
 msgid "_Refresh search index..."
@@ -351,7 +349,7 @@ msgstr "Іздеу индексін жаңа_рту..."
 
 #: data/ui/CatfishWindow.ui:1813
 msgid "_Keyboard Shortcuts"
-msgstr "_Пернетақта жарлықтары"
+msgstr "_Пернелер тіркесімдері"
 
 #: data/ui/CatfishWindow.ui:1854
 msgid "_Preferences"
@@ -359,17 +357,17 @@ msgstr "_Баптаулар"
 
 #: data/ui/CatfishWindow.ui:1895
 msgid "_About"
-msgstr "Осы т_уралы"
+msgstr "Бағдарлама т_уралы"
 
 #: catfish/__init__.py:38
 msgid "Usage: %prog [options] path query"
-msgstr "Қолданылуы: %prog [опцииялар] жол сұраным"
+msgstr "Қолданылуы: %prog [опциялар] жол сұраным"
 
 #: catfish/__init__.py:43
 msgid "Show debug messages (-vv will also debug catfish_lib)"
 msgstr ""
-"Жөндеу хабарламаларын көрсету (-vv сонымен бірге catfish_lib да жөндеу "
-"хабарламаларын көрсетеді)"
+"Жөндеу хабарламаларын көрсету (-vv опциясы catfish_lib жөндеу хабарламаларын"
+" да көрсетеді)"
 
 #: catfish/__init__.py:46
 msgid "Use large icons"
@@ -377,7 +375,7 @@ msgstr "Үлкен таңбашаларды қолдану"
 
 #: catfish/__init__.py:48
 msgid "Use thumbnails"
-msgstr "Кіші көріністерді қолдану"
+msgstr "Нобайларды қолдану"
 
 #: catfish/__init__.py:50
 msgid "Display time in ISO format"
@@ -386,7 +384,7 @@ msgstr "Уақытты ISO пішімінде көрсету"
 #. Translators: Do not translate PATH, it is a variable.
 #: catfish/__init__.py:52
 msgid "Set the default search path"
-msgstr "Үнсіз келісім бойынша іздеу орнын орнатады"
+msgstr "Бастапқы іздеу орнын орнату"
 
 #: catfish/__init__.py:54
 msgid "Perform exact match"
@@ -404,13 +402,12 @@ msgstr "Толық мәтіндік іздеуді орындау"
 msgid ""
 "If path and query are provided, start searching when the application is "
 "displayed."
-msgstr "Жолы және сұраным берілсе, қолданба көрсетілген кезде іздеуді бастау."
+msgstr "Жол мен сұраным берілсе, қолданба көрсетілгенде іздеуді бастау."
 
 #: catfish/__init__.py:62
 msgid "set a default column to sort by (name|size|path|date|type),(asc|desc)"
 msgstr ""
-"сұрыптау үшін бастапқы бағанды таңдаңыз "
-"(name|size|path|date|type),(asc|desc)"
+"Бастапқы сұрыптау бағанын таңдау (name|size|path|date|type),(asc|desc)"
 
 #: catfish/__init__.py:65
 msgid "Close after selecting a file"
@@ -422,7 +419,7 @@ msgstr "Файлды таңдағаннан кейін жаппау"
 
 #: catfish/CatfishShortcutsDialog.py:39
 msgid "Catfish Keyboard Shortcuts"
-msgstr "Catfish пернетақта жарлықтары"
+msgstr "Catfish пернелер тіркесімдері"
 
 #: catfish/CatfishShortcutsDialog.py:44
 msgid "Main Window"
@@ -434,7 +431,7 @@ msgstr "Іздеу бумасын ашу/орнату"
 
 #: catfish/CatfishShortcutsDialog.py:46
 msgid "Focus Search Box"
-msgstr "Іздеу өрісіне фокустау"
+msgstr "Іздеу өрісіне фокус беру"
 
 #: catfish/CatfishShortcutsDialog.py:47
 msgid "Stop Ongoing Search"
@@ -442,7 +439,7 @@ msgstr "Жүріп жатқан іздеуді тоқтату"
 
 #: catfish/CatfishShortcutsDialog.py:48
 msgid "Toggle Filter Sidebar"
-msgstr "Сүзгі бүйірлік панелін көрсету/жасыру"
+msgstr "Сүзгілердің бүйірлік панелін көрсету/жасыру"
 
 #: catfish/CatfishShortcutsDialog.py:49
 msgid "Toggle Hidden Files"
@@ -470,11 +467,11 @@ msgstr "Барлығын таңдаудан шығару, фокусты ізд�
 
 #: catfish/CatfishShortcutsDialog.py:56
 msgid "Open Context Menu"
-msgstr "Контекст мәзірін ашу"
+msgstr "Контекстік мәзірді ашу"
 
 #: catfish/CatfishShortcutsDialog.py:57
 msgid "Show in File Manager"
-msgstr "Файлдық басқарушыда көрсету"
+msgstr "Файл басқарушысында көрсету"
 
 #: catfish/CatfishShortcutsDialog.py:58
 msgid "Rename Selected Item"
@@ -513,8 +510,8 @@ msgid ""
 "Enter your query above to find your files\n"
 "or click the %s icon for more options."
 msgstr ""
-"Файлдарыңызды табу үшін жоғарыда сұранымды енгізіңіз\n"
-"немесе көбірек опциялар үшін %s таңбашасын шертіңіз."
+"Файлдарды табу үшін жоғарыдағы өріске сұраным енгізіңіз\n"
+"немесе қосымша опцияларды көру үшін %s таңбашасын шертіңіз."
 
 #: catfish/CatfishWindow.py:829
 msgid "An error occurred while updating the database."
@@ -540,7 +537,7 @@ msgstr "Жабу"
 #. Set the dialog status to running.
 #: catfish/CatfishWindow.py:918
 msgid "Updating..."
-msgstr "Жаңарту..."
+msgstr "Жаңартылуда..."
 
 #: catfish/CatfishWindow.py:953
 msgid "Stop Search"
@@ -569,7 +566,7 @@ msgstr "Бума табылмады."
 #: catfish/CatfishWindow.py:1374
 #, python-format
 msgid "\"%s\" could not be opened."
-msgstr "\"%s\" ашу мүмкін емес."
+msgstr "«%s» ашу мүмкін емес."
 
 #: catfish/CatfishWindow.py:1447
 msgid "Open Multiple Windows?"
@@ -577,7 +574,7 @@ msgstr "Бірнеше терезені ашу керек пе?"
 
 #: catfish/CatfishWindow.py:1450
 msgid "Continue opening {} file manager windows at once?"
-msgstr "Бір уақытта {} файлдар басқарушысын ашуды жалғастыру керек пе?"
+msgstr "Файл басқарушысының {} терезесін бірден ашу керек пе?"
 
 #: catfish/CatfishWindow.py:1516
 msgid "Enter the new name:"
@@ -586,7 +583,7 @@ msgstr "Жаңа атауын енгізіңіз:"
 #: catfish/CatfishWindow.py:1587 catfish/CatfishWindow.py:1613
 #, python-format
 msgid "\"%s\" could not be saved."
-msgstr "\"%s\" сақтау мүмкін емес."
+msgstr "«%s» сақтау мүмкін емес."
 
 #: catfish/CatfishWindow.py:1594
 msgid "Selected Results"
@@ -595,12 +592,12 @@ msgstr "Таңдалған нәтижелер"
 #: catfish/CatfishWindow.py:1629
 #, python-format
 msgid "\"%s\" could not be deleted."
-msgstr "\"%s\" өшіру мүмкін емес."
+msgstr "«%s» өшіру мүмкін емес."
 
 #: catfish/CatfishWindow.py:1668
 #, python-format
 msgid "Save \"%s\" as..."
-msgstr "\"%s\" қалайша сақтау..."
+msgstr "«%s» файлын басқаша сақтау..."
 
 #: catfish/CatfishWindow.py:1704
 #, python-format
@@ -608,8 +605,8 @@ msgid ""
 "Are you sure that you want to \n"
 "permanently delete \"%s\"?"
 msgstr ""
-"\"%s\" толығымен өшіруді\n"
-"шынымен қалайсыз ба?"
+"«%s» файлын\n"
+"толығымен өшіру керек пе?"
 
 #: catfish/CatfishWindow.py:1708
 #, python-format
@@ -617,8 +614,8 @@ msgid ""
 "Are you sure that you want to \n"
 "permanently delete the %i selected files?"
 msgstr ""
-"%i таңдалған файлды толығымен\n"
-"өшіруді шынымен қалайсыз ба?"
+"Таңдалған %i файлды\n"
+"толығымен өшіру керек пе?"
 
 #: catfish/CatfishWindow.py:1711
 msgid "If you delete a file, it is permanently lost."
@@ -626,7 +623,7 @@ msgstr "Файлды өшірсеңіз, ол қайтарылмастай жо�
 
 #: catfish/CatfishWindow.py:1745
 msgid "Filename"
-msgstr "Файл аты"
+msgstr "Файл атауы"
 
 #: catfish/CatfishWindow.py:1746
 msgid "Size"
@@ -642,11 +639,11 @@ msgstr "Алдын ала қарау"
 
 #: catfish/CatfishWindow.py:1764
 msgid "Details"
-msgstr "Ақпараты"
+msgstr "Толық ақпарат"
 
 #: catfish/CatfishWindow.py:1970
 msgid "Open with default applications"
-msgstr "Үнсіз келісім бойынша қолданбасымен ашу"
+msgstr "Бастапқы қолданбалармен ашу"
 
 #: catfish/CatfishWindow.py:1986
 msgid "Open with"
@@ -665,13 +662,13 @@ msgid ""
 "Try making your search less specific\n"
 "or try another directory."
 msgstr ""
-"Іздеуіңізді жалпылау етіп көріңіз\n"
+"Іздеу шарттарын жеңілдетіп көріңіз\n"
 "немесе басқа буманы таңдаңыз."
 
 #: catfish/CatfishWindow.py:2200
 msgid "file"
 msgid_plural "files"
-msgstr[0] "секунд"
+msgstr[0] "файл"
 msgstr[1] "файл"
 
 #: catfish/CatfishWindow.py:2201
@@ -684,7 +681,7 @@ msgstr[1] "секунд"
 #. variables.
 #: catfish/CatfishWindow.py:2204
 msgid "{n} {files} found in {m:.{prec}f} {seconds}"
-msgstr "{n} {files} табылды, {m:.{prec}f} {секунд} ішінде"
+msgstr "{m:.{prec}f} {seconds} ішінде {n} {files} табылды"
 
 #: catfish/CatfishWindow.py:2214 catfish/CatfishWindow.py:2217
 msgid "bytes"
@@ -692,21 +689,21 @@ msgstr "байт"
 
 #: catfish/CatfishWindow.py:2405
 msgid "Searching..."
-msgstr "Іздеу..."
+msgstr "Ізделуде..."
 
 #: catfish/CatfishWindow.py:2413
 #, python-format
 msgid "\"%s\" - searching | Catfish"
-msgstr "\"%s\" - іздеу | Catfish"
+msgstr "«%s» - іздеу | Catfish"
 
 #: catfish/CatfishWindow.py:2533
 #, python-format
 msgid "\"%s\" - results | Catfish"
-msgstr "\"%s\" - нәтижелер | Catfish"
+msgstr "«%s» - нәтижелер | Catfish"
 
 #: catfish_lib/catfishconfig.py:92
 msgid "Catfish is a versatile file searching tool."
-msgstr "Catfish - бұл файлдардың іздеудің әмбебап сайманы."
+msgstr "Catfish — файл іздеуге арналған әмбебап сайман."
 
 #: catfish_lib/SudoDialog.py:124
 msgid "Password Required"
@@ -738,12 +735,12 @@ msgid ""
 "The application '%s' lets you\n"
 "modify essential parts of your system."
 msgstr ""
-"'%s' қолданбасы сізге жүйеңіздің маңызды\n"
+"«%s» қолданбасы сізге жүйеңіздің маңызды\n"
 "бөліктерін өзгертуге мүмкіндік береді."
 
 #: data/metainfo/catfish.appdata.xml.in:8
 msgid "Versatile file searching tool"
-msgstr "Файлдарды іздеудің икемді құралы"
+msgstr "Файл іздеуге арналған икемді сайман"
 
 #: data/metainfo/catfish.appdata.xml.in:11
 msgid ""
@@ -753,11 +750,10 @@ msgid ""
 "modification date, file type, and file contents, users will no longer be "
 "dependent on the file manager or organization skills."
 msgstr ""
-"Catfish - бұл шағын, жылдам және қуатты файлдарды іздеу құралы. Нәтижелерге "
-"баса назар аударатын минималды интерфейсті қолданып, ол пайдаланушыларға "
-"файл басқарушысыз-ақ қажетті файлдарды табуға көмектеседі. Өзгерту күні, "
-"файл түрі және файл мазмұны сияқты қуатты сүзгілермен пайдаланушылар бұдан "
-"былай файл менеджеріне немесе ұйымдастыру әдеттеріне тәуелді болмайды."
+"Catfish — файл іздеуге арналған шағын, жылдам әрі қуатты утилита. Оның ықшам"
+" интерфейсі іздеу нәтижелеріне баса назар аударады. Файлдарды өзгертілген "
+"күні, түрі және мазмұны бойынша сүзуге болады. Осылайша файл басқарушысын "
+"ашпай-ақ, файлдардың қалай реттелгеніне қарамастан, керегін оңай табасыз."
 
 #: data/metainfo/catfish.appdata.xml.in:25
 msgid "The main Catfish window displaying image search results"
@@ -768,5 +764,5 @@ msgid ""
 "The main Catfish window displaying available filters and filtered search "
 "results"
 msgstr ""
-"Қолжетімді сүзгілер және сүзгіленген іздеу нәтижелерін көрсететін Catfish "
-"басты терезесі "
+"Қолжетімді сүзгілер мен сүзгіленген іздеу нәтижелері көрсетілген Catfish "
+"негізгі терезесі"
