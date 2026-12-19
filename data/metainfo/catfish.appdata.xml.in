@@ -33,7 +33,7 @@
   <translation type="gettext">catfish</translation>
 
   <url type="homepage">https://docs.xfce.org/apps/catfish/start</url>
-  <url type="bugtracker">https://bugzilla.xfce.org</url>
+  <url type="bugtracker">https://gitlab.xfce.org/apps/catfish/-/work_items</url>
   <url type="help">https://docs.xfce.org/apps/catfish/start</url>
 
   <update_contact>bluesabre@xfce.org</update_contact>
