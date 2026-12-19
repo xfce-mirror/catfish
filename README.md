@@ -32,9 +32,9 @@ See [NEWS](https://gitlab.xfce.org/apps/catfish/-/blob/master/NEWS) for details 
 
 From source:
 
-    meson setup build
-    meson compile -C build
-    meson install -C build
+    % meson setup build
+    % meson compile -C build
+    % meson install -C build
 
 ### Uninstallation
 
