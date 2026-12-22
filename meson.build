@@ -18,11 +18,11 @@ if not python3.language_version().version_compare('>= 3.7')
 endif
 
 dependency_versions = {
-  'glib': '>= 2.50.0',
-  'gtk': '>= 3.22.0',
+  'glib': '>= 2.66.0',
+  'gtk': '>= 3.24.0',
   'gdk-pixbuf': '>= 2.42.8',
   'pango': '>= 1.38.0',
-  'xfce4': '>= 4.16.0',
+  'xfce4': '>= 4.18.0',
   'zeitgeist': '>= 1.0',
 }
 
