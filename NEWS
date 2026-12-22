@@ -1,3 +1,45 @@
+4.20.2 (2026-12-22)
+======
+- Rename po/POTFILES.in to po/POTFILES
+- build: Bump min required versions
+- Add '%' prefix to commands in README
+- Replace old GNOME bugtracker with GitLab
+- Change bugtracker link to GitLab
+- Release pressed keys when context menu is shown
+- Add context menu keybind for results
+- Add Keyboard Shortcuts Info Dialog
+- Add Ctrl+Enter for Show in File Manager
+- Release pressed keys when window focus is lost
+- Add warning when opening multiple file manager windows
+- Fix issue where Open dialog disables right click on results
+- Fix locale env vars handling
+- I18n: Update po/LINGUAS list
+- Restore use of GtkTreeModelSort
+- Remove remaining commas as word separator
+- Fix search for quoted strings
+- Fix previous commit
+- I18n: Update po/LINGUAS list
+- Sanitize regex passed to locate
+- Add ms-excel to document list
+- I18n: Update po/LINGUAS list
+- Fix use of ngettext
+- Set prgname to application ID
+- Use built-in 'which'
+- Add missing string to translate
+- Remove po/Makevars
+- I18n: Update po/LINGUAS list
+- README.md: Add uninstall info
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Basque, Belarusian, Bulgarian,
+  Catalan, Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (United
+  Kingdom), Esperanto, Estonian, Finnish, French, Galician, Georgian,
+  German, Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kabyle, Kazakh, Korean, Lao, Latvian, Lithuanian,
+  Malay, Norwegian Bokmål, Occitan (post 1500), Polish, Portuguese,
+  Portuguese (Brazil), Romanian, Russian, Serbian, Slovak, Slovenian,
+  Spanish, Swedish, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 4.20.1 (2025-05-21)
 ======
 - build: Show git revision info in dev versions
