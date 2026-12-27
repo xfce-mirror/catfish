@@ -28,11 +28,11 @@ msgstr "Catfish - Quaesītor plicārum"
 
 #: org.xfce.Catfish.desktop.in:4
 msgid "File search"
-msgstr "Quaesītor plicārum"
+msgstr "Quaestiō plicārum"
 
 #: org.xfce.Catfish.desktop.in:5
 msgid "Search the file system"
-msgstr "Quaere systēma plicārum"
+msgstr "Quaere in systēmate plicārum"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or
 #. localize the semicolons! The list MUST also end with a semicolon!
@@ -42,7 +42,7 @@ msgstr "plicae;invenīre;locum reperīre;investīgāre;quaerere;"
 
 #: data/ui/CatfishPreferences.ui:14
 msgid "Catfish Preferences"
-msgstr "Catfish optiōnēs"
+msgstr "Optiōnēs Catfish"
 
 #: data/ui/CatfishPreferences.ui:30
 msgid "_Close"
@@ -50,15 +50,16 @@ msgstr "_Claude"
 
 #: data/ui/CatfishPreferences.ui:111
 msgid "Classic (_Titlebar)"
-msgstr "Classicum (_Tabula titulī)"
+msgstr "Classica (_Sēptum titulī)"
 
 #: data/ui/CatfishPreferences.ui:161
 msgid "_Modern (CSD)"
-msgstr "_Hodiernum (CSD)"
+msgstr "_Hodierna (CSD)"
 
 #: data/ui/CatfishPreferences.ui:213
 msgid "Your new window layout will be applied after restarting Catfish."
-msgstr "Tuam novam positionem fenestrae adhibitur post reinitio Catfish."
+msgstr ""
+"Nova dispositiō fenestrae adhibēbitur postquam Catfish iterum incēperit."
 
 #: data/ui/CatfishPreferences.ui:236
 msgid "Window Layout"
@@ -66,23 +67,23 @@ msgstr "Dispositiō fenestrae"
 
 #: data/ui/CatfishPreferences.ui:269
 msgid "Show _hidden files in the results"
-msgstr "Ostende plicās _occultās in responsis"
+msgstr "Ostende plicās _occultās inter inventa"
 
 #: data/ui/CatfishPreferences.ui:285
 msgid "Show filter _sidebar"
-msgstr ""
+msgstr "Ostende tabulam _laterālem filtrōrum"
 
 #: data/ui/CatfishPreferences.ui:301
 msgid "Show file sizes in binary format"
-msgstr ""
+msgstr "Ostende magnitūdinem plicārum in fōrmā bināriā"
 
 #: data/ui/CatfishPreferences.ui:305
 msgid "Uncheck to show file size in decimal format"
-msgstr ""
+msgstr "Tolle notam ut magnitūdō plicae in fōrmā decimālī ostendātur."
 
 #: data/ui/CatfishPreferences.ui:324
 msgid "Display Options"
-msgstr "Ostende optiōnēs"
+msgstr "Optiōnēs aspectūs"
 
 #: data/ui/CatfishPreferences.ui:340
 msgid "Appearance"
@@ -102,7 +103,7 @@ msgstr "_Adde"
 
 #: data/ui/CatfishPreferences.ui:424
 msgid "Remove Directory"
-msgstr "Rēmovē directōrium"
+msgstr "Removē directōrium"
 
 #: data/ui/CatfishPreferences.ui:425
 msgid "_Remove"
@@ -110,15 +111,15 @@ msgstr "_Removē"
 
 #: data/ui/CatfishPreferences.ui:453
 msgid "Exclude Directories"
-msgstr "Exclude directoriā"
+msgstr "Directōria exclūsa"
 
 #: data/ui/CatfishPreferences.ui:485
 msgid "Close the search _window after opening a file"
-msgstr "Claude _fenestram quaestiōnis post plicam aperit"
+msgstr "Claude _fenestram quaestiōnis postquam plicam aperueris"
 
 #: data/ui/CatfishPreferences.ui:501
 msgid "Search within compressed files (.zip, .odt, .docx)"
-msgstr ""
+msgstr "Quaere in plicīs compressīs (.zip, .odt, .docx)"
 
 #: data/ui/CatfishPreferences.ui:523
 msgid "Miscellaneous"
@@ -126,7 +127,7 @@ msgstr "Miscellānea"
 
 #: data/ui/CatfishPreferences.ui:539
 msgid "Advanced"
-msgstr "Prōvectus"
+msgstr "Prōvectae"
 
 #: data/ui/CatfishWindow.ui:10 data/ui/CatfishWindow.ui:119
 msgid "Select a Folder"
@@ -134,7 +135,7 @@ msgstr "Sēlige directōrium"
 
 #: data/ui/CatfishWindow.ui:53
 msgid "Folder not found!"
-msgstr "Directōrium nōn invenitur!"
+msgstr "Directōrium nōn inventum est!"
 
 #. Restore Cancel button
 #. Buttons
@@ -149,17 +150,17 @@ msgstr "Sēlige directōrium"
 
 #: data/ui/CatfishWindow.ui:177
 msgid "_Open"
-msgstr "_Aperi"
+msgstr "_Aperī"
 
 #: data/ui/CatfishWindow.ui:188
 msgid "_Open with..."
-msgstr "_Aperi cum..."
+msgstr "Aperī _cum..."
 
 #. This menu contains the menu items: _Open, Show in _File Manager, _Copy
 #. Location, Save _As, _Delete
 #: data/ui/CatfishWindow.ui:205
 msgid "Show in _File Manager"
-msgstr "Ostende in administratore plicārum"
+msgstr "Ostende in administrātōre _plicārum"
 
 #: data/ui/CatfishWindow.ui:216
 msgid "_Rename"
@@ -169,7 +170,7 @@ msgstr "_Trānsnōminā"
 #. Location, Save _As, _Delete
 #: data/ui/CatfishWindow.ui:232
 msgid "_Copy Location"
-msgstr "_Duplica locum"
+msgstr "Duplicā _locum"
 
 #: data/ui/CatfishWindow.ui:243
 msgid "_Save as..."
@@ -177,19 +178,21 @@ msgstr "_Servā ut..."
 
 #: data/ui/CatfishWindow.ui:254
 msgid "_Copy selected items to folder..."
-msgstr "_Duplica selectās rēs ad directorium..."
+msgstr "Duplicā sēlēctās _rēs in directōrium..."
 
 #: data/ui/CatfishWindow.ui:271
 msgid "_Delete..."
-msgstr "_Dele..."
+msgstr "_Dēlē..."
 
 #: data/ui/CatfishWindow.ui:295
 msgid "File Extensions"
-msgstr ""
+msgstr "Extēnsiōnēs plicārum"
 
 #: data/ui/CatfishWindow.ui:316
 msgid "Enter a comma-separated list of file extensions (e.g. odt, png, txt)"
 msgstr ""
+"Scrībe indicem extēnsiōnum plicārum virgulīs sēparātārum (exemplī grātiā: "
+"odt, png, txt)"
 
 #: data/ui/CatfishWindow.ui:344
 msgid "Documents"
@@ -205,7 +208,7 @@ msgstr "Imāginēs"
 
 #: data/ui/CatfishWindow.ui:368
 msgid "Music"
-msgstr "Musica"
+msgstr "Mūsica"
 
 #: data/ui/CatfishWindow.ui:376
 msgid "Videos"
@@ -225,11 +228,11 @@ msgstr "Alia"
 
 #: data/ui/CatfishWindow.ui:408
 msgid "Extension..."
-msgstr ""
+msgstr "Extēnsiō..."
 
 #: data/ui/CatfishWindow.ui:434
 msgid "Any time"
-msgstr "Alitempus"
+msgstr "Quōlibet tempore"
 
 #: data/ui/CatfishWindow.ui:442 catfish/CatfishWindow.py:2068
 msgid "Today"
@@ -237,11 +240,11 @@ msgstr "Hodiē"
 
 #: data/ui/CatfishWindow.ui:450
 msgid "This week"
-msgstr "Hac septimana"
+msgstr "Hāc septimānā"
 
 #: data/ui/CatfishWindow.ui:458
 msgid "This month"
-msgstr "Hac mensis"
+msgstr "Hōc mēnse"
 
 #: data/ui/CatfishWindow.ui:466
 msgid "Custom..."
@@ -249,15 +252,15 @@ msgstr "Ad arbitrium..."
 
 #: data/ui/CatfishWindow.ui:538 data/ui/CatfishWindow.ui:633
 msgid "Go to Today"
-msgstr "Ī ad hodiem"
+msgstr "Ī ad diem hodiernum"
 
 #: data/ui/CatfishWindow.ui:566
 msgid "<b>Start Date</b>"
-msgstr "<b>Diēs incipiationis</b>"
+msgstr "<b>Diēs initiī</b>"
 
 #: data/ui/CatfishWindow.ui:661
 msgid "<b>End Date</b>"
-msgstr "<b>Diēs finatiōnis</b>"
+msgstr "<b>Diēs fīnis</b>"
 
 #: data/ui/CatfishWindow.ui:676 catfish_lib/Window.py:239
 #: data/metainfo/catfish.appdata.xml.in:7
@@ -271,6 +274,8 @@ msgstr "Renovā"
 #: data/ui/CatfishWindow.ui:745
 msgid "The search database is more than 7 days old.  Update now?"
 msgstr ""
+"Basis datōrum quaestiōnis ante plūs quam septem diēs renovāta est. Vīsne eam"
+" nunc renovāre?"
 
 #: data/ui/CatfishWindow.ui:803
 msgid "File Type"
@@ -278,11 +283,11 @@ msgstr "Genus plicae"
 
 #: data/ui/CatfishWindow.ui:942 catfish/CatfishWindow.py:1748
 msgid "Modified"
-msgstr ""
+msgstr "Mūtāta"
 
 #: data/ui/CatfishWindow.ui:1133 catfish/CatfishWindow.py:2407
 msgid "Results will be displayed as soon as they are found."
-msgstr ""
+msgstr "Plicae ostendentur simul ac inventae erunt."
 
 #: data/ui/CatfishWindow.ui:1270
 msgid "Unlock"
@@ -290,25 +295,27 @@ msgstr "Reserā"
 
 #: data/ui/CatfishWindow.ui:1322
 msgid "<b>Database:</b>"
-msgstr "<b>basis datārum:</b>"
+msgstr "<b>Basis datōrum:</b>"
 
 #: data/ui/CatfishWindow.ui:1335
 msgid "<b>Updated:</b>"
-msgstr "<b>Rēnovāvīt</b>"
+msgstr "<b>Renovāta:</b>"
 
 #: data/ui/CatfishWindow.ui:1348
 msgid "<big><b>Update Search Database</b></big>"
-msgstr ""
+msgstr "<big><b>Renovā basim datōrum quaestiōnis</b></big>"
 
 #: data/ui/CatfishWindow.ui:1362
 msgid ""
 "For faster search results, the search database needs to be refreshed.\n"
 "This action requires administrative rights."
 msgstr ""
+"Ut plicās celerius invenīre possīs, basis datōrum quaestiōnis renovanda est.\n"
+"Haec āctiō iūra administrātōris requīrit."
 
 #: data/ui/CatfishWindow.ui:1494
 msgid "Update Search Database"
-msgstr ""
+msgstr "Renovā basim datōrum quaestiōnis"
 
 #: data/ui/CatfishWindow.ui:1518
 msgid "Search for files"
@@ -316,35 +323,35 @@ msgstr "Quaere plicās"
 
 #: data/ui/CatfishWindow.ui:1564
 msgid "Compact List"
-msgstr ""
+msgstr "Index compactus"
 
 #: data/ui/CatfishWindow.ui:1583
 msgid "Thumbnails"
-msgstr "Imaginēs parvae"
+msgstr "Imāginēs parvae"
 
 #: data/ui/CatfishWindow.ui:1634
 msgid "Show _sidebar"
-msgstr ""
+msgstr "Ostende tabulam _laterālem"
 
 #: data/ui/CatfishWindow.ui:1673
 msgid "Show _hidden files"
-msgstr "Ostende plicās _cēlātās"
+msgstr "Ostende plicās occul_tās"
 
 #: data/ui/CatfishWindow.ui:1688
 msgid "Search file _contents"
-msgstr ""
+msgstr "Quaere in _contentīs plicārum"
 
 #: data/ui/CatfishWindow.ui:1705
 msgid "_Match results exactly"
-msgstr ""
+msgstr "Congruant _exāctē"
 
 #: data/ui/CatfishWindow.ui:1758
 msgid "_Refresh search index..."
-msgstr ""
+msgstr "_Renovā indicem quaestiōnis..."
 
 #: data/ui/CatfishWindow.ui:1813
 msgid "_Keyboard Shortcuts"
-msgstr "_Compendia clāviātūrae"
+msgstr "Com_pendia clāviātūrae"
 
 #: data/ui/CatfishWindow.ui:1854
 msgid "_Preferences"
@@ -352,78 +359,81 @@ msgstr "_Optiōnēs"
 
 #: data/ui/CatfishWindow.ui:1895
 msgid "_About"
-msgstr "_Dē"
+msgstr "_Dē Catfish"
 
 #: catfish/__init__.py:38
 msgid "Usage: %prog [options] path query"
-msgstr ""
+msgstr "Ūsus: %prog [optiōnēs] iter quaestiō"
 
 #: catfish/__init__.py:43
 msgid "Show debug messages (-vv will also debug catfish_lib)"
 msgstr ""
+"Ostende nūntiōs ad vitia indāganda (-vv etiam nūntiōs catfish_lib ostendet)"
 
 #: catfish/__init__.py:46
 msgid "Use large icons"
-msgstr "Adhibe magnās īcōnēs"
+msgstr "Adhibe magnās īconēs"
 
 #: catfish/__init__.py:48
 msgid "Use thumbnails"
-msgstr "Adhibe imaginēs parvās"
+msgstr "Adhibe imāginēs parvās"
 
 #: catfish/__init__.py:50
 msgid "Display time in ISO format"
-msgstr "Ostende tempus in formā ISO"
+msgstr "Ostende tempus in fōrmā ISO"
 
 #. Translators: Do not translate PATH, it is a variable.
 #: catfish/__init__.py:52
 msgid "Set the default search path"
-msgstr "Constitue praedēsignatam quaesitionem iterinam"
+msgstr "Cōnstitue iter quaestiōnis praedēsignātum"
 
 #: catfish/__init__.py:54
 msgid "Perform exact match"
-msgstr ""
+msgstr "Congruant exāctē"
 
 #: catfish/__init__.py:56
 msgid "Include hidden files"
-msgstr "Include plicās cēlātās"
+msgstr "Inclūde plicās occultās"
 
 #: catfish/__init__.py:58
 msgid "Perform fulltext search"
-msgstr ""
+msgstr "Quaere in tōtō textū"
 
 #: catfish/__init__.py:60
 msgid ""
 "If path and query are provided, start searching when the application is "
 "displayed."
-msgstr ""
+msgstr "Sī iter et quaestiō dantur, quaere cum applicātiō ostenditur."
 
 #: catfish/__init__.py:62
 msgid "set a default column to sort by (name|size|path|date|type),(asc|desc)"
 msgstr ""
+"Cōnstitue columnam praedēsignātam secundum quam ōrdinēs "
+"(name|size|path|date|type),(asc|desc)"
 
 #: catfish/__init__.py:65
 msgid "Close after selecting a file"
-msgstr "Claude post plicam sēliget"
+msgstr "Claude postquam plicam sēlēgeris"
 
 #: catfish/__init__.py:67
 msgid "Do not close after selecting a file"
-msgstr "Noli claudare post plicam sēliget"
+msgstr "Nōlī claudere postquam plicam sēlēgeris"
 
 #: catfish/CatfishShortcutsDialog.py:39
 msgid "Catfish Keyboard Shortcuts"
-msgstr "Catfish compendia clavicordiae"
+msgstr "Compendia clāviātūrae Catfish"
 
 #: catfish/CatfishShortcutsDialog.py:44
 msgid "Main Window"
-msgstr "Primaria Fenestra"
+msgstr "Fenestra prīncipālis"
 
 #: catfish/CatfishShortcutsDialog.py:45
 msgid "Open/Set Search Folder"
-msgstr "Aperi/Constitue Quaestationem directōrium"
+msgstr "Aperī aut cōnstitue directōrium quaestiōnis"
 
 #: catfish/CatfishShortcutsDialog.py:46
 msgid "Focus Search Box"
-msgstr ""
+msgstr "Fac āctuōsum spatium quaestiōnis"
 
 #: catfish/CatfishShortcutsDialog.py:47
 msgid "Stop Ongoing Search"
@@ -431,15 +441,15 @@ msgstr "Dēsine plicās quaerere"
 
 #: catfish/CatfishShortcutsDialog.py:48
 msgid "Toggle Filter Sidebar"
-msgstr ""
+msgstr "Ostende aut cēlā tabulam laterālem filtrōrum"
 
 #: catfish/CatfishShortcutsDialog.py:49
 msgid "Toggle Hidden Files"
-msgstr ""
+msgstr "Ostende aut cēlā plicās occultās"
 
 #: catfish/CatfishShortcutsDialog.py:50
 msgid "Toggle Fullscreen Mode"
-msgstr ""
+msgstr "Alternā modum scrīniī plēnī"
 
 #: catfish/CatfishShortcutsDialog.py:51
 msgid "Quit Catfish"
@@ -447,42 +457,42 @@ msgstr "Exī Catfish"
 
 #: catfish/CatfishShortcutsDialog.py:53
 msgid "Results"
-msgstr "Responsi"
+msgstr "Inventa"
 
 #: catfish/CatfishShortcutsDialog.py:54
 msgid "Select All Results"
-msgstr "Sēlige omnēs responsōs"
+msgstr "Sēlige omnia inventa"
 
 #: catfish/CatfishShortcutsDialog.py:55
 msgid "Deselect All, Return Focus to Search"
-msgstr ""
+msgstr "Sēlige nūllās plicās, Redī ad spatium quaestiōnis"
 
 #: catfish/CatfishShortcutsDialog.py:56
 msgid "Open Context Menu"
-msgstr "Aperi indicem contextūs"
+msgstr "Aperī indicem contextūs"
 
 #: catfish/CatfishShortcutsDialog.py:57
 msgid "Show in File Manager"
-msgstr "Ostende in administratore plicārum"
+msgstr "Ostende in administrātōre plicārum"
 
 #: catfish/CatfishShortcutsDialog.py:58
 msgid "Rename Selected Item"
-msgstr "Mūtā rem selectam"
+msgstr "Trānsnōminā rem sēlēctam"
 
 #: catfish/CatfishShortcutsDialog.py:59
 msgid "Copy Selected Paths to Clipboard"
-msgstr ""
+msgstr "Duplicā itinera sēlēcta ad latibulum"
 
 #: catfish/CatfishShortcutsDialog.py:60
 msgid "Delete Selected Items"
-msgstr "Dēlē selectās rēs"
+msgstr "Dēlē rēs sēlēctās"
 
 #. Translators: this text is displayed next to
 #. a filename that is not utf-8 encoded.
 #: catfish/CatfishWindow.py:109
 #, python-format
 msgid "%s (invalid encoding)"
-msgstr "%s (invalida cōdificātiō)"
+msgstr "%s (cōdificātiō nōn valida)"
 
 #: catfish/CatfishWindow.py:151
 msgid "translator-credits"
@@ -490,7 +500,7 @@ msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
 
 #: catfish/CatfishWindow.py:303
 msgid "Unknown"
-msgstr "Ignōtus"
+msgstr "Nōn constat"
 
 #: catfish/CatfishWindow.py:307
 msgid "Never"
@@ -502,10 +512,12 @@ msgid ""
 "Enter your query above to find your files\n"
 "or click the %s icon for more options."
 msgstr ""
+"Scrībe quaestiōnem tuam suprā ut plicās tuās inveniās\n"
+"aut īconem %s preme prō plūribus optiōnibus."
 
 #: catfish/CatfishWindow.py:829
 msgid "An error occurred while updating the database."
-msgstr ""
+msgstr "Error accidit dum basis datōrum renovātur."
 
 #: catfish/CatfishWindow.py:831
 msgid "Authentication failed."
@@ -513,11 +525,11 @@ msgstr "Comprobātiō nōn successit."
 
 #: catfish/CatfishWindow.py:837
 msgid "Authentication cancelled."
-msgstr ""
+msgstr "Comprobātiō rescissa est."
 
 #: catfish/CatfishWindow.py:843
 msgid "Search database updated successfully."
-msgstr ""
+msgstr "Basis datōrum quaestiōnis fēlīciter renovāta est."
 
 #. Update the Cancel button to Close, make it default
 #: catfish/CatfishWindow.py:904
@@ -539,32 +551,32 @@ msgid ""
 "Press the cancel button or the Escape key to stop."
 msgstr ""
 "Quaeritur...\n"
-"Preme bullam \"Rescinde\" aut clāvem Esc ut quaesītiōnem sistās."
+"Preme bullam \"Rescinde\" aut clāvem Esc ut quaerere dēsinās."
 
 #: catfish/CatfishWindow.py:965
 msgid "Begin Search"
-msgstr "Incipe qaestionem"
+msgstr "Incipe quaestiōnem"
 
 #: catfish/CatfishWindow.py:1103
 msgid "No folder selected."
-msgstr "Nūllum directōrium seligetur."
+msgstr "Nūllum directōrium sēlēctum est."
 
 #: catfish/CatfishWindow.py:1108
 msgid "Folder not found."
-msgstr "Directōrium nōn invenitur."
+msgstr "Directōrium nōn inventum est."
 
 #: catfish/CatfishWindow.py:1374
 #, python-format
 msgid "\"%s\" could not be opened."
-msgstr "\"%s\" aperire nōn potuit."
+msgstr "\"%s\" aperīrī nōn potuit."
 
 #: catfish/CatfishWindow.py:1447
 msgid "Open Multiple Windows?"
-msgstr "Aperi multās fenestrās?"
+msgstr "Vīsne multās fenestrās aperīre?"
 
 #: catfish/CatfishWindow.py:1450
 msgid "Continue opening {} file manager windows at once?"
-msgstr "Pergisne fenestrās administrātōris plicārum simul aperīre?"
+msgstr "Pergisne {} fenestrās administrātōris plicārum simul aperīre?"
 
 #: catfish/CatfishWindow.py:1516
 msgid "Enter the new name:"
@@ -573,16 +585,16 @@ msgstr "Scrībe novum nōmen:"
 #: catfish/CatfishWindow.py:1587 catfish/CatfishWindow.py:1613
 #, python-format
 msgid "\"%s\" could not be saved."
-msgstr "\"%s\" servare nōn potuit."
+msgstr "\"%s\" servārī nōn potuit."
 
 #: catfish/CatfishWindow.py:1594
 msgid "Selected Results"
-msgstr "Selecti responsi"
+msgstr "Inventa sēlēcta"
 
 #: catfish/CatfishWindow.py:1629
 #, python-format
 msgid "\"%s\" could not be deleted."
-msgstr "\"%s\" delere nōn potuit."
+msgstr "\"%s\" dēlērī nōn potuit."
 
 #: catfish/CatfishWindow.py:1668
 #, python-format
@@ -595,8 +607,8 @@ msgid ""
 "Are you sure that you want to \n"
 "permanently delete \"%s\"?"
 msgstr ""
-"Certusne es? Vīs\n"
-"perpetuō dēlēs \"%s\"?"
+"Vīsne vērē\n"
+"\"%s\" perpetuō dēlēre?"
 
 #: catfish/CatfishWindow.py:1708
 #, python-format
@@ -604,8 +616,8 @@ msgid ""
 "Are you sure that you want to \n"
 "permanently delete the %i selected files?"
 msgstr ""
-"Certusne es? Vīs perpetuō\n"
-"deles %i sēlectās plicās?"
+"Vīsne vērē\n"
+"%i plicās sēlēctās perpetuō dēlēre?"
 
 #: catfish/CatfishWindow.py:1711
 msgid "If you delete a file, it is permanently lost."
@@ -629,11 +641,11 @@ msgstr "Praevīsum"
 
 #: catfish/CatfishWindow.py:1764
 msgid "Details"
-msgstr "Dēscriptīvi"
+msgstr "Singula"
 
 #: catfish/CatfishWindow.py:1970
 msgid "Open with default applications"
-msgstr "Aperī cum Praedēsignātīs Applicātiōnibus"
+msgstr "Aperī cum applicātiōnibus praedēsignātīs"
 
 #: catfish/CatfishWindow.py:1986
 msgid "Open with"
@@ -645,14 +657,14 @@ msgstr "Herī"
 
 #: catfish/CatfishWindow.py:2189
 msgid "No files found."
-msgstr "Nullās plicās inveniuntur."
+msgstr "Nūllae plicae inventae sunt."
 
 #: catfish/CatfishWindow.py:2191
 msgid ""
 "Try making your search less specific\n"
 "or try another directory."
 msgstr ""
-"Cōnāre latius quaerere\n"
+"Cōnāre lātius quaerere\n"
 "aut in aliō directōriō quaerere."
 
 #: catfish/CatfishWindow.py:2200
@@ -664,44 +676,44 @@ msgstr[1] "plicae"
 #: catfish/CatfishWindow.py:2201
 msgid "second"
 msgid_plural "seconds"
-msgstr[0] "secundus"
+msgstr[0] "secunda"
 msgstr[1] "secundae"
 
 #. Translators: Do not translate words between curly braces, they are
 #. variables.
 #: catfish/CatfishWindow.py:2204
 msgid "{n} {files} found in {m:.{prec}f} {seconds}"
-msgstr "{n} {files} invenitur in {m:.{prec}f} {seconds}"
+msgstr "Inventa: {n} {files}; tempus: {m:.{prec}f} {seconds}"
 
 #: catfish/CatfishWindow.py:2214 catfish/CatfishWindow.py:2217
 msgid "bytes"
-msgstr "octēta"
+msgstr "octētī"
 
 #: catfish/CatfishWindow.py:2405
 msgid "Searching..."
-msgstr "Quaerit..."
+msgstr "Quaeritur..."
 
 #: catfish/CatfishWindow.py:2413
 #, python-format
 msgid "\"%s\" - searching | Catfish"
-msgstr "\"%s\" - quaerit | Catfish"
+msgstr "\"%s\" - quaeritur | Catfish"
 
 #: catfish/CatfishWindow.py:2533
 #, python-format
 msgid "\"%s\" - results | Catfish"
-msgstr "\"%s\" - responsi | Catfish"
+msgstr "\"%s\" - inventa | Catfish"
 
 #: catfish_lib/catfishconfig.py:92
 msgid "Catfish is a versatile file searching tool."
-msgstr ""
+msgstr "Catfish est īnstrūmentum versātile ad plicās quaerendās."
 
 #: catfish_lib/SudoDialog.py:124
 msgid "Password Required"
-msgstr "Tessera requirit"
+msgstr "Tessera requīritur"
 
 #: catfish_lib/SudoDialog.py:161
 msgid "Incorrect password... try again."
-msgstr "Invalida tessera... conare iterum."
+msgstr "Tessera nōn valida... cōnāre iterum."
 
 #: catfish_lib/SudoDialog.py:171
 msgid "Password:"
@@ -716,6 +728,8 @@ msgid ""
 "Enter your password to\n"
 "perform administrative tasks."
 msgstr ""
+"Scrībe tesseram tuam ut\n"
+"opera administrātiōnis faciās."
 
 #: catfish_lib/SudoDialog.py:205
 #, python-format
@@ -723,10 +737,12 @@ msgid ""
 "The application '%s' lets you\n"
 "modify essential parts of your system."
 msgstr ""
+"Applicātiō '%s' tibi permittit ut\n"
+"partēs necessāriās systēmatis tuī mūtēs."
 
 #: data/metainfo/catfish.appdata.xml.in:8
 msgid "Versatile file searching tool"
-msgstr ""
+msgstr "Īnstrūmentum versātile ad plicās quaerendās"
 
 #: data/metainfo/catfish.appdata.xml.in:11
 msgid ""
@@ -737,18 +753,20 @@ msgid ""
 "dependent on the file manager or organization skills."
 msgstr ""
 "Catfish est parva, celeris et valēns applicātiō ad plicās quaerendās. "
-"Interfaciem simplicem habet, quā praecipuē ea quae inventa sunt ostenduntur."
-" Ūtentibus auxilium fert ut plicās quibus egent sine administrātōre plicārum"
-" inveniant. Filtrīs validīs, ut diē mūtātiōnis, genere plicae et contentīs "
-"plicae, ūtentēs neque administrātōre plicārum neque arte plicās ordinandī "
-"iam egent."
+"Interfaciem simplicem habet, quā praecipuē inventa ostenduntur. Ūtentibus "
+"auxilium fert ut plicās quibus egent sine administrātōre plicārum inveniant."
+" Filtrīs validīs, quae secundum diem mūtātiōnis, genus plicae et contenta "
+"eius operantur, ūtentēs iam neque administrātōre plicārum neque arte plicās "
+"ordinandī egent."
 
 #: data/metainfo/catfish.appdata.xml.in:25
 msgid "The main Catfish window displaying image search results"
-msgstr ""
+msgstr "Fenestra prīncipālis Catfish, quae imāginēs inventās ostendit"
 
 #: data/metainfo/catfish.appdata.xml.in:29
 msgid ""
 "The main Catfish window displaying available filters and filtered search "
 "results"
 msgstr ""
+"Fenestra prīncipālis Catfish, in quā filtra quae praestō sunt et inventa "
+"filtrāta ostenduntur"
